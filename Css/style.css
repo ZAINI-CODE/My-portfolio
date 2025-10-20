@@ -147,7 +147,6 @@ nav ul li a:active{
     color: white;
     padding: 20px 80px;
 }
-
 .icons img{
     background-color: rgb(8, 185, 216);
     padding: 15px;
@@ -175,8 +174,8 @@ nav ul li a:active{
 .cloud p{
     font-size: 13px;
     line-height: 1.8;
-    margin:10px 0px 0px 100px;
     margin-top: 10px;
+    margin-left: 100px;
 }
 .pros{
     display: grid;
@@ -252,14 +251,11 @@ nav ul li a:active{
     padding: 20px;
 }
 .written{
-    margin-left: 90px;
-    text-align: center;
-}
-.written{
     display: flex;
     flex-direction: column;
     align-self:center;
     text-align: left;
+    margin-left: 90px;
 }
 .written p{
     margin-top: 10px;
@@ -314,8 +310,7 @@ nav ul li a:active{
 .stand h2{
     color: white;
     text-align: center;
-    padding: 40px   20px;
-
+    padding: 40px 20px;
 }
 .stand h3{
     display: flex;
@@ -326,7 +321,8 @@ nav ul li a:active{
     display: grid;
     grid-template-columns: repeat(4,230px);
     gap: 20px;
-    justify-content: center;margin-top: 50px;
+    justify-content: center;
+    margin-top: 50px;
 }
 .customer{
     color: white;
@@ -362,73 +358,234 @@ nav ul li a:active{
     font-weight: lighter;
     line-height: 1.8;
     width: 300px;
-    padding: ;
-
 }
 .recent{
-  text-align: center;
-  padding: 40px 20px;
-  background-color: whitesmoke;
-  color: black;
+    text-align: center;
+    padding: 40px 20px;
+    background-color: whitesmoke;
+    color: black;
 }
 .recent h2{
-  font-size: 20px;
-  font-weight: bold;
-  margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
 }
 .recent p{
-  font-size: 14px;
-  color: #3e3b3b;
-  margin-bottom: 30px;
+    font-size: 14px;
+    color: #3e3b3b;
+    margin-bottom: 30px;
 }
 .my_img {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
 }
 .screen {
-  width: 250px;
-  margin: 10px;
+    width: 250px;
+    margin: 10px;
 }
 .screen img {
-  width: 100%;
-  height: auto;
-  display: block;
+    width: 100%;
+    height: auto;
+    display: block;
 }
 footer{
-  background-color: #0b2a4a;
-  color: white;
-  padding: 40px 20px;
-  font-family: Arial, sans-serif;
+    background-color: #0b2a4a;
+    color: white;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
 }
 .foot_name{
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
-  border-bottom: 1px solid #2f4f6f;
-  padding-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    border-bottom: 1px solid #2f4f6f;
+    padding-bottom: 20px;
 }
 .support{
-  flex: 1;
-  min-width: 200px;
-  margin: 10px;
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
 }
 .support h3{
-  margin-bottom: 10px;
-  font-size: 16px;
+    margin-bottom: 10px;
+    font-size: 16px;
 }
 .support ul{
-  list-style: none;
-  padding: 0;
+    list-style: none;
+    padding: 0;
 }
 .support li{
-  margin-bottom: 6px;
-  font-size: 14px;
-  color: #d1d1d1;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #d1d1d1;
 }
 .last_line{
-  text-align: center;
-  margin-top: 20px;
-  font-size: 13px;
-  color: #ccc;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #ccc;
+}
+
+/* MEDIA QUERIES */
+
+@media only screen and (max-width: 480px){
+    body, .main{
+        overflow-x: hidden;
+    }
+    nav{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+    nav ul{
+        flex-direction: column;
+        gap: 10px;
+        margin-left: 0;
+    }
+    .first h2{
+        font-size: 22px;
+        margin: 120px 20px 0 20px;
+        line-height: 1.3;
+    }
+    .first p{
+        font-size: 14px;
+        margin: 20px;
+    }
+    .third{
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 20px;
+    }
+    .third img{
+        position: static;
+        margin: 0 auto;
+        display: block;
+    }
+    .engage{
+        grid-template-columns: 1fr;
+        margin-top: 40px;
+    }
+    .text{
+        width: 90%;
+        margin: 20px auto;
+        padding: 20px;
+    }
+    .brands{
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin: 20px;
+    }
+    .cloud{
+        grid-template-columns: 1fr;
+        margin: 20px;
+        padding: 10px;
+    }
+    .design{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .multi-box{
+        grid-template-columns: 1fr 1fr;
+        margin: 20px;
+    }
+    .understand{
+        height: auto;
+        background-size: cover;
+        padding: 20px 0;
+    }
+    .stats{
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+    footer .foot_name{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+}
+
+@media only screen and (max-width: 768px){
+    nav ul{
+        gap: 15px;
+        margin-left: 10px;
+    }
+    .first h2{
+        font-size: 28px;
+        margin: 150px 20px 0 20px;
+    }
+    .first p{
+        font-size: 15px;
+        margin: 20px;
+    }
+    .third{
+        grid-template-columns: repeat(2, 1fr);
+        justify-content: center;
+        gap: 20px;
+    }
+    .engage{
+        grid-template-columns: 1fr;
+    }
+    .brands{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .multi-box{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .design{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .cloud{
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+    .stats{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media only screen and (max-width: 1024px){
+    .third{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+    .brands{
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .multi-box{
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .engage{
+        grid-template-columns: 1fr;
+    }
+    .text{
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .design{
+        grid-template-columns: 1fr 1fr;
+    }
+    .cloud{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media only screen and (min-width: 1025px){
+    .third{
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .brands{
+        grid-template-columns: repeat(3, 370px);
+    }
+    .multi-box{
+        grid-template-columns: repeat(4, 300px);
+    }
+    .engage{
+        grid-template-columns: 1fr 1fr;
+    }
+    .cloud{
+        grid-template-columns: 1fr 1fr;
+    }
 }
